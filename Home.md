@@ -18,8 +18,3 @@ In a series of stories, students are asked to utilize the provided shields to su
 
 
 
-
-
-
-[1]: C. V. de Carvalho, "Is game-based learning suitable for engineering education?," Proceedings of the 2012 IEEE Global Engineering Education Conference (EDUCON), Marrakech, Morocco, 2012, pp. 1-8, doi: 10.1109/EDUCON.2012.6201140.
-
