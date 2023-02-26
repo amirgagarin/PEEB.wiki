@@ -19,7 +19,7 @@ He has won several industrial and academic awards, including the Young Scientist
 ### Riyaz Ahamed Sheikh
 
 ### Amir Mokhtarpour [[LinkedIn]](https://www.linkedin.com/in/amirmokhtarpour/) [[Portfolio]](https://linktr.ee/amirgagarin)
-Amir Mokhtarpour is an Undergrad Electrical Engineering student at Purdue University Fort Wayne. He joined the team later, and had used his background in electronics to help to design the second generation of the kits.
+Amir Mokhtarpour is an undergrad Electrical Engineering student at Purdue University Fort Wayne. He joined the team later on and used his background in electronics and helped to design the second generation of the kit.
 ### 
 ## What are the shields?
 ### SOS
