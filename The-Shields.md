@@ -2,12 +2,14 @@
 
 
 # [SOS](https://github.com/amirgagarin/PEEB/tree/Generation1/SOS)
+![SOS shield](https://user-images.githubusercontent.com/18309909/221390926-8c057fb4-69cb-4daf-82c1-bae47a926ff6.png)
+
 ## StoryLine
 In this first challenge, students are asked to make a device capable of sending Morse codes, specifically the SOS code, using the electric buzzer.
 
 [Letter](https://github.com/amirgagarin/PEEB/blob/c0790c20750315e7e8baf2559e76c014fb04dd57/SOS/Letter%20-%20Studio%202%20-%20ENGR128.pdf)
 
-##Handout
+## Handout
 [Handout](https://github.com/amirgagarin/PEEB/blob/c0790c20750315e7e8baf2559e76c014fb04dd57/SOS/Handout%20-%20Studio%202%20-%20ENGR128.docx)
 
 ## Objectives
@@ -50,8 +52,10 @@ In this challenge, students are asked to make a device capable of managing the w
 [Handout](https://github.com/amirgagarin/PEEB/blob/c0790c20750315e7e8baf2559e76c014fb04dd57/Water/Handout%20-%20Studio%203%20-%20ENGR128.docx)
 
 ## Objectives
-* introducing if statements, Analog Read (from ADC), and Serial Communications in Arduino
-* 
+* Introducing Reed sensor, push switch, and water level sensor.
+
+* Teaching conditional statements, Analog Read (from ADC), and Serial Communications in Arduino
+
 ## [Schematic](https://github.com/amirgagarin/PEEB/blob/c0790c20750315e7e8baf2559e76c014fb04dd57/Water/Water.kicad_sch)
 ## [PCB](https://github.com/amirgagarin/PEEB/blob/c0790c20750315e7e8baf2559e76c014fb04dd57/Water/Water.kicad_pcb)
 ## Example Code
@@ -73,6 +77,11 @@ void loop() {
 }
 ```
 ***
+
+![safety shield](https://user-images.githubusercontent.com/18309909/221391064-6705ab7b-25f3-40c0-82c2-282791c4f5f5.png)
+![food shield](https://user-images.githubusercontent.com/18309909/221391066-9ffd0120-3621-4314-adfd-a03fb3fed089.png)
+
+
 # [] ()
 ## Storyline
 
