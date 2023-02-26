@@ -23,10 +23,15 @@ Amir Mokhtarpour is an undergrad Electrical Engineering student at Purdue Univer
 ### 
 ## What are the shields?
 SOS
-FOOD
+
+Food
+
 Safety
+
 Water
-## What are the students review?
+
+[Read more](https://github.com/amirgagarin/PEEB/wiki/The-Shields)
+## What are the students' reviews?
 
 
 
