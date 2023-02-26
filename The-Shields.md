@@ -9,10 +9,9 @@ the SOS kit's objectives are:
 * Teaching the basics of Arduino programming, including controlling outputs, to the students.
 
 
-### The Sheild
-#### Schematic
-#### PCB
-#### Example Code:
+### Schematic
+### PCB
+### Example Code:
 
 ```
 void setup()
