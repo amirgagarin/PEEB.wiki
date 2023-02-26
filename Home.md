@@ -11,14 +11,14 @@ In a series of stories, students are asked to utilize the provided shields to su
 
 ***
 ## Who has designed the PEEB?
-### Dr. Claudio Freitas [[LinkedIn]](https://www.linkedin.com/in/claudiocsfreitas/) [[Website]](https://www.claudiocsfreitas.com/)
+### Dr. Claudio Freitas [[LinkedIn]](https://www.linkedin.com/in/claudiocsfreitas/) [[Website]](https://www.claudiocsfreitas.com/) [[GitHub]](https://github.com/cfreitas07)
 Dr. Claudio Freitas is an engineer, researcher, and an assistant professor of First-Year Engineering at [Purdue University Fort Wayne](https://www.google.com/url?q=https%3A%2F%2Fwww.pfw.edu%2F&sa=D&sntz=1&usg=AOvVaw05bOdHJKtpcb99C9P6ZykB). His primary areas of expertise include digital and online instruction and educational technologies. He is a former senior engineer with +6 years of industry experience in embedded and electrical systems. He led the development and implementation of the hardware-in-the-loop testing laboratory from Fiat Chrysler Automobiles in Brazil. He also developed award-winning educational technology tools for humanitarian settings. As a researcher, he has done interdisciplinary research, curriculum design, and instruction in engineering design in displacement settings in Jordan and Kenya. 
 
 He has won several industrial and academic awards, including the Young Scientist Award from the International Society for Engineering Pedagogy, the best paper selected by the Duncan Fraser Award, and selected as part of the "Future Entrepreneur Initiative" supported by the Redempreendia program. He has co-authored two journal publications and more than 17 conference papers. He served as the President and Global Student Forum international chair for the Student Platform for Engineering Education Development, which aimed to provide a student voice to the global engineering education community. He also co-founded an award-winning organization called the Student Chapter of the Brazilian Automation Society which aimed to foster the integration of students in automation engineering into society. He is a global ambassador of Thought for Food and a member of the Tech Task team from the Inter-Agency Network for Education in Emergencies. 
 
 ### Riyaz Ahamed Sheikh
 
-### Amir Mokhtarpour [[LinkedIn]](https://www.linkedin.com/in/amirmokhtarpour/) [[Portfolio]](https://linktr.ee/amirgagarin)
+### Amir Mokhtarpour [[LinkedIn]](https://www.linkedin.com/in/amirmokhtarpour/) [[Portfolio]](https://linktr.ee/amirgagarin) [[GitHub]](https://github.com/amirgagarin)
 Amir Mokhtarpour is an undergrad Electrical Engineering student at Purdue University Fort Wayne. He joined the team later on and used his background in electronics to design the second generation of the kit.
 ### 
 ## What are the shields?
