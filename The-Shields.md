@@ -39,6 +39,8 @@ void loop() {
 
 ***
 # [Water](https://github.com/amirgagarin/PEEB/tree/Generation1/Water)
+![water shield](https://user-images.githubusercontent.com/18309909/221390869-48fa2810-3da6-45e2-ae9d-69d0d609cf07.png)
+
 ## Storyline
 In this challenge, students are asked to make a device capable of managing the water level in a tank.
 
