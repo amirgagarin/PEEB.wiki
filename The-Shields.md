@@ -1,7 +1,7 @@
 # SOS
-## Story Line
+### Story Line
 
-## Objectives
+### Objectives
 the SOS kit's objectives are:
 * Introducing LED,Resistor, and electrical buzzer components
 * Measuring current and voltage using a multimeter
@@ -9,10 +9,10 @@ the SOS kit's objectives are:
 * Teaching the basics of Arduino programming, including controlling outputs, to the students.
 
 
-## The Sheild
-### Schematic
-### PCB
-### Example Code:
+### The Sheild
+#### Schematic
+#### PCB
+#### Example Code:
 
 ```
 void setup()
