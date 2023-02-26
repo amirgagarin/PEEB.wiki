@@ -194,7 +194,7 @@ void loop() {
 # TODO
 
 ## [Schematic]()
-![image](https://user-images.githubusercontent.com/18309909/221392255-9d0feec8-dc6f-4a64-931e-597fad4fbb51.png)
+![image](https://user-images.githubusercontent.com/18309909/221392281-47593616-daec-43ec-bad7-100c1252a404.png)
 
 ## [PCB]()
 ![image](https://user-images.githubusercontent.com/18309909/221392098-4e43ee1d-4469-43ac-bf0c-deceb96300f5.png)
