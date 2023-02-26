@@ -20,7 +20,7 @@ He has won several industrial and academic awards, including the Young Scientist
 
 ### Amir Mokhtarpour [[LinkedIn]](https://www.linkedin.com/in/amirmokhtarpour/) [[Portfolio]](https://linktr.ee/amirgagarin) [[GitHub]](https://github.com/amirgagarin)
 Amir Mokhtarpour is an undergrad Electrical Engineering student at Purdue University Fort Wayne. He joined the team later on and used his background in electronics to design the second generation of the kit.
-### 
+***
 ## What are the shields?
 SOS
 
@@ -31,8 +31,10 @@ Safety
 Water
 
 [Read more](https://github.com/amirgagarin/PEEB/wiki/The-Shields)
+***
 ## What are the students' reviews?
 
+# TODO
 
 
 
@@ -40,7 +42,6 @@ Water
 
 
 
-
-
-
-[1] C. V. de Carvalho, "Is game-based learning suitable for engineering education?," Proceedings of the 2012 IEEE Global Engineering Education Conference (EDUCON), Marrakech, Morocco, 2012, pp. 1-8, doi: 10.1109/EDUCON.2012.6201140.
+***
+## References 
+> [1] C. V. de Carvalho, "Is game-based learning suitable for engineering education?," Proceedings of the 2012 IEEE Global Engineering Education Conference (EDUCON), Marrakech, Morocco, 2012, pp. 1-8, doi: 10.1109/EDUCON.2012.6201140.
