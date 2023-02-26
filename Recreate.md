@@ -11,7 +11,7 @@
 
 > Breadboard [Amazon](https://amzn.to/41tFb48)
 
-> Power converter [Amazon](https://amzn.to/3SxHdfx)
+> DC to DC converter [Amazon](https://amzn.to/3SxHdfx)
 
 > Power supply (9V-24V 3A) [Amazon](https://amzn.to/3ZkPsgT)
 
@@ -21,6 +21,11 @@
 
 > Jack power connector splitter [Amazon](https://amzn.to/3XXDd8V)
 
+> Resistor Pack [Amazon](https://amzn.to/3m2boPz)
+
+>
+
 ## 
 > SG90 - Servo motor [Amazon](https://amzn.to/3xPT8vA)
+
 > 5v Active buzzer [Amazon](https://amzn.to/3KCzryK)
