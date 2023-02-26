@@ -3,10 +3,24 @@ The Portable Experimenter Engineering Board (PEEB) is a kit that augments studen
 
 
 ***
-## What is PEEB?
-PEEB is an open-source compilation of Arduino-based shields to help first-year engineering students to learn the fundamentals of electrical and computer engineering concepts in a story-based simulation. Gaming and simulation environments are excellent learning tools because they can replicate real contexts or even provide training situations that occur in very specific circumstances. [[1]](https://ieeexplore.ieee.org/document/6201140)
-In a series of stories, students are asked to utilize the provided shields to survive on an abandoned island. They are being asked to assemble simple circuits on a breadboard and use Arduino IDE to program an Arduino Uno board which then the corresponding shield would be connected to. The shields are designed in a way that the challenges and the level of difficulty in programming would increase over time.
+## What is the PEEB?
+PEEB is an open-source compilation of [Arduino](https://www.arduino.cc/)-based shields to help first-year engineering students to learn the fundamentals of electrical and computer engineering concepts in a story-based simulation. Gaming and simulation environments are excellent learning tools because they can replicate real contexts or even provide training situations that occur in very specific circumstances. [[1]](https://ieeexplore.ieee.org/document/6201140)
+In a series of stories, students are asked to utilize the provided shields to survive on an abandoned island. They are being asked to assemble simple circuits on a breadboard and use Arduino IDE to program an Arduino Uno board which then the corresponding shield would be connected to. The shields are designed in a way that the challenges and the level of difficulty in programming would increase over time. The PCB and Schematics have been designed with [KiCad](https://www.kicad.org/)
 
+
+
+***
+## Who has designed the PEEB?
+### Dr. Claudio Freitas [[LinkedIn]](https://www.linkedin.com/in/claudiocsfreitas/) [[Website]](https://www.claudiocsfreitas.com/)
+Dr. Claudio Freitas is an engineer, researcher, and an assistant professor of First-Year Engineering at [Purdue University Fort Wayne](https://www.google.com/url?q=https%3A%2F%2Fwww.pfw.edu%2F&sa=D&sntz=1&usg=AOvVaw05bOdHJKtpcb99C9P6ZykB). His primary areas of expertise include digital and online instruction and educational technologies. He is a former senior engineer with +6 years of industry experience in embedded and electrical systems. He led the development and implementation of the hardware-in-the-loop testing laboratory from Fiat Chrysler Automobiles in Brazil. He also developed award-winning educational technology tools for humanitarian settings. As a researcher, he has done interdisciplinary research, curriculum design, and instruction in engineering design in displacement settings in Jordan and Kenya. 
+
+He has won several industrial and academic awards, including the Young Scientist Award from the International Society for Engineering Pedagogy, the best paper selected by the Duncan Fraser Award, and selected as part of the "Future Entrepreneur Initiative" supported by the Redempreendia program. He has co-authored two journal publications and more than 17 conference papers. He served as the President and Global Student Forum international chair for the Student Platform for Engineering Education Development, which aimed to provide a student voice to the global engineering education community. He also co-founded an award-winning organization called the Student Chapter of the Brazilian Automation Society which aimed to foster the integration of students in automation engineering into society. He is a global ambassador of Thought for Food and a member of the Tech Task team from the Inter-Agency Network for Education in Emergencies. 
+
+### Riyaz Ahamed Sheikh
+
+### Amir Mokhtarpour [[LinkedIn]](https://www.linkedin.com/in/amirmokhtarpour/) [[Portfolio]](https://linktr.ee/amirgagarin)
+Amir Mokhtarpour is an Undergrad Electrical Engineering student at Purdue University Fort Wayne. He joined the team later, and had used his background in electronics to help to design the second generation of the kits.
+### 
 ## What are the shields?
 ### SOS
 ### FOOD
