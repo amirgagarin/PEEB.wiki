@@ -5,7 +5,7 @@ The Portable Experimenter Engineering Board (PEEB) is a kit that augments studen
 ***
 ## What is the PEEB?
 PEEB is an open-source compilation of [Arduino](https://www.arduino.cc/)-based shields to help first-year engineering students to learn the fundamentals of electrical and computer engineering concepts in a story-based simulation. Gaming and simulation environments are excellent learning tools because they can replicate real contexts or even provide training situations that occur in very specific circumstances. [[1]](https://ieeexplore.ieee.org/document/6201140)
-In a series of stories, students are asked to utilize the provided shields to survive on an abandoned island. They are being asked to assemble simple circuits on a breadboard and use Arduino IDE to program an Arduino Uno board which then the corresponding shield would be connected to. The shields are designed in a way that the challenges and the level of difficulty in programming would increase over time. The PCB and Schematics have been designed with [KiCad](https://www.kicad.org/)
+In a series of stories, students are asked to utilize the provided shields to survive on an abandoned island. They are being asked to assemble simple circuits on a breadboard and use Arduino IDE to program an Arduino Uno board which then the corresponding shield would be connected to. The shields are designed in a way that the challenges and the level of difficulty in programming would increase over time. Finally, students are asked to write a professional memo about their design process. It is noteworthy that the PCB and Schematics were designed with [KiCad](https://www.kicad.org/), and 3d cases were designed on [AutoCAD](https://www.autodesk.com/autocad)
 
 
 
