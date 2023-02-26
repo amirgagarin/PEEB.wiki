@@ -1,4 +1,4 @@
-# SOS Kit
+# SOS
 ## Story Line
 
 ## Objectives
