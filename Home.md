@@ -22,11 +22,11 @@ He has won several industrial and academic awards, including the Young Scientist
 Amir Mokhtarpour is an undergrad Electrical Engineering student at Purdue University Fort Wayne. He joined the team later on and used his background in electronics to design the second generation of the kit.
 ### 
 ## What are the shields?
-### SOS
-### FOOD
-### Safety
-### Water
-
+SOS
+FOOD
+Safety
+Water
+## What are the students review?
 
 
 
