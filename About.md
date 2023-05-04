@@ -4,7 +4,7 @@ The Portable Experimenter Engineering Board (PEEB) is a kit that augments studen
 
 ***
 ## What is the PEEB?
-PEEB is an open-source compilation of [Arduino](https://www.arduino.cc/)-based shields to help first-year engineering students to learn the fundamentals of electrical and computer engineering concepts in a story-based simulation. Gaming and simulation environments are excellent learning tools because they can replicate real contexts or even provide training situations that occur in very specific circumstances. [[1]](https://ieeexplore.ieee.org/document/6201140)
+PEEB is an open-source compilation of [Arduino](https://www.arduino.cc/)-based shields to help first-year engineering students to learn the fundamentals of electrical and computer engineering concepts in a story-based simulation. Gaming and simulation environments are excellent learning tools because they can replicate real contexts or even provide training situations that occur in very specific circumstances.
 In a series of stories, students are asked to utilize the provided shields to survive on an abandoned island. They are being asked to assemble simple circuits on a breadboard and use Arduino IDE to program an Arduino Uno board which then the corresponding shield would be connected to. The shields are designed in a way that the challenges and the level of difficulty in programming would increase over time. Finally, students are asked to write a professional memo about their design process. It is noteworthy that the PCB and Schematics were designed with [KiCad](https://www.kicad.org/), and 3d cases were designed on [AutoCAD](https://www.autodesk.com/autocad)
 
 
@@ -42,9 +42,6 @@ Water
 
 
 
-***
-## References 
-> [1] C. V. de Carvalho, "Is game-based learning suitable for engineering education?," Proceedings of the 2012 IEEE Global Engineering Education Conference (EDUCON), Marrakech, Morocco, 2012, pp. 1-8, doi: 10.1109/EDUCON.2012.6201140.
 
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">PEEB</span> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.<br />Based on a work at <a xmlns:dct="http://purl.org/dc/terms/" href="https://github.com/amirgagarin/PEEB" rel="dct:source">https://github.com/amirgagarin/PEEB</a>.
