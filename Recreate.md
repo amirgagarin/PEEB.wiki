@@ -1,7 +1,3 @@
-# 3d Model
-
-# PCBs
-
 # Components
 
 ##General:
