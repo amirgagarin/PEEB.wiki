@@ -16,8 +16,6 @@ Dr. Claudio Freitas is an engineer, researcher, and an assistant professor of Fi
 
 He has won several industrial and academic awards, including the Young Scientist Award from the International Society for Engineering Pedagogy, the best paper selected by the Duncan Fraser Award, and selected as part of the "Future Entrepreneur Initiative" supported by the Redempreendia program. He has co-authored two journal publications and more than 17 conference papers. He served as the President and Global Student Forum international chair for the Student Platform for Engineering Education Development, which aimed to provide a student voice to the global engineering education community. He also co-founded an award-winning organization called the Student Chapter of the Brazilian Automation Society which aimed to foster the integration of students in automation engineering into society. He is a global ambassador of Thought for Food and a member of the Tech Task team from the Inter-Agency Network for Education in Emergencies. 
 
-### Riyaz Ahamed Shaik
-
 ### Amir Mokhtarpour [[LinkedIn]](https://www.linkedin.com/in/amirmokhtarpour/) [[Portfolio]](https://linktr.ee/amirgagarin) [[GitHub]](https://github.com/amirgagarin)
 Amir Mokhtarpour is an undergrad Electrical Engineering student at Purdue University Fort Wayne. He joined the team later on and used his background in electronics to design the second generation of the kit.
 ***
