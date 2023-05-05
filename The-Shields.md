@@ -91,7 +91,7 @@ void loop() {
 # TODO
 
 
-##Handout
+## Handout
 [Handout](https://github.com/amirgagarin/PEEB/blob/c0790c20750315e7e8baf2559e76c014fb04dd57/Safety/Handout%20-%20Studio%204%20-%20ENGR128.docx)
 
 ## Objectives
