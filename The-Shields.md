@@ -88,7 +88,7 @@ void loop() {
 ![safety shield](https://user-images.githubusercontent.com/18309909/221391064-6705ab7b-25f3-40c0-82c2-282791c4f5f5.png)
 ## Storyline
 
-# TODO
+TODO
 
 
 ## Handout
@@ -182,16 +182,16 @@ void loop() {
 # [Food](../tree/Generation1/Food)
 ![food shield](https://user-images.githubusercontent.com/18309909/221391066-9ffd0120-3621-4314-adfd-a03fb3fed089.png)
 ## Storyline
-# TODO
+TODO
 
 [Letter]()
 
 ##Handout
 [Handout]()
-# TODO
+TODO
 
 ## Objectives
-# TODO
+TODO
 
 ## [Schematic]()
 ![image](https://user-images.githubusercontent.com/18309909/221392281-47593616-daec-43ec-bad7-100c1252a404.png)
